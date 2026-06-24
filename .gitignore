@@ -1,32 +1,66 @@
-# Prerequisites
-*.d
+# Pastas geradas pela Unity (Cache, temporários, builds e logs)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Capturas de memória e gravações podem ser muito pesadas
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
 
-# Precompiled Headers
-*.gch
-*.pch
+# Descomente a linha abaixo se quiser ignorar o plugin do Asset Store Tools
+# /[Aa]ssets/AssetStoreTools*
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# Plugin autogerado do Jetbrains Rider
+/[Aa]ssets/Plugins/Editor/JetBrains*
 
-# Fortran module files
-*.mod
-*.smod
+# Diretório de cache do Visual Studio e Gradle
+.vs/
+.gradle/
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
+# Arquivos de solução e projeto autogerados por IDEs (Visual Studio, MonoDevelop, Rider)
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
 
-# Executables
-*.exe
-*.out
+# Arquivos meta gerados pela Unity para arquivos ignorados
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Arquivo gerado pela Unity em relatórios de crash
+sysinfo.txt
+
+# Builds e pacotes
+*.apk
+*.aab
+*.unitypackage
 *.app
+
+# Arquivo gerado pelo Crashlytics
+crashlytics-build.properties
+
+# Arquivos gerados pelo Sistema Operacional (Windows / macOS)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
